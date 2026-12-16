@@ -1,28 +1,5 @@
 {
-  "mentors": [
-    {
-      "name": "Bryan J",
-      "schedulingUrl": "https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3fNSDk6rQFLKxXc3sNbI9VQRSNibLlQl2RptO0KbnSE8n3TUdu2YKTpx6O2hxWkay_wHD8owM5"
-    },
-    {
-      "name": "Lukas R",
-      "schedulingUrl": "https://calendly.com/lukasrupprecht305/30min"
-    },
-    {
-      "name": "Mohammad A",
-      "schedulingUrl": "https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1sOtPDd65o182pyvZm7yX3AriHz3NROe9sHXwkRMd9vg544e_DFpq9ofXTV1Eq8P-gRtiD_TYl"
-    },
-    {
-      "name": "Srikar B",
-      "schedulingUrl": "https://calendly.com/bvssrikar/30min"
-    },
-    {
-      "name": "Venkataraman B",
-      "schedulingUrl": "https://calendly.com/mailvenkat/new-meeting?back=1 "
-    }
-  ],
-  "groupSessionLink": [
-    "https://codethedream.slack.com/docs/T07EHJ738/F0C3G5PFK5Z?focus_section_id=temp:C:YZB526ffa3197d24f1aa31caf2b2"
-  ],
-  "generatedAt": "2026-12-15T08:51:30.880Z"
+  "mentors": [],
+  "groupSessionLink": "",
+  "generatedAt": "2026-12-16T04:29:47.321Z"
 }
